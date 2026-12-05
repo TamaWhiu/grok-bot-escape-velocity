@@ -1,12 +1,12 @@
-# Grok Bot Escape-Velocity
+# Grok Bot Escape Velocity 🚀
 
 *Private draft for my review. Not yet public.*
 
-I'm Tama, a builder at heart: a developer and architect who partners with the business to turn technology into real value. I'm based in Singapore, and more mature than most people building with AI agents. I started in technology on the infrastructure side, then moved into development with Classic ASP, ASP.NET, SQL Server and SharePoint. As a Solution Architect and later an Enterprise Architect, working directly with the business in the finance industry, I was always looking for technology that helps a business and adds value, not just a shiny new Flux Capacitor.
+I'm Tama, a builder at heart: a developer and architect who partners with the business to turn technology into real value. I'm based in Singapore, and probably older than most people building with AI agents. I started in technology on the infrastructure side, then moved into development with Classic ASP, ASP.NET, SQL Server and SharePoint. As a Solution Architect and later an Enterprise Architect, working directly with the business in the finance industry, I was always looking for technology that helps a business and adds value, not just a shiny new Flux Capacitor.
 
-That carried on into my personal projects. I explored React, newer frameworks, CI pipelines and hosting options like Kubernetes. But too often they took more time to build and put up barriers instead of adding value: more to learn, and no giant leaps forward. So I stopped.
+That carried on into my personal projects. I explored React, UI, newer frameworks, CI pipelines and hosting options like Kubernetes. But too often they took more time to build and put up barriers instead of adding value: more to learn, and no giant leaps forward in delivery. So I stopped.
 
-Every product and tech team I've been part of was reasonably large and held back by one barrier or another. So while I had high hopes for Grok Bot, I was sceptical. All I can say is wow. The productivity is through the bloody roof! I have never iterated, failed, pivoted, delivered, learnt and looped like this.
+Every product and tech team I've been part of was reasonably large and held back by one barrier or another. So while I had high hopes for Grok Bot, I was sceptical. All I can say is wow. The productivity is through the roof! I have never iterated, failed, pivoted, delivered, learnt/ and looped like this.  I've had to flip my mindset and not focus on the expected linear approach and just go big. 
 
 I run around 20 Grok Bots: a number of them for family operations, and the key ones for building, which I cover below. With a builder's skill set and an adding-value mindset, Grok Bot is phenomenal. It's a journey.
 
