@@ -41,7 +41,7 @@ flowchart TD
 
 ### 1. Documentation and governance came first
 
-The thing that surprised me most is that the bots are only as good as the rules I write down.
+What interested me most is that the bots are only as good as the rules I write down.
 
 - **Tama Brief Standard.** One note that every bot follows when it writes to me. It started as v1.2 on 19 October and is now v1.8, locked on 4 December. It asks every message to open with the bot's read of what I need, put the items that need me first, number everything the same way, and end with one next action. I review it every Friday morning.
 - **Rules grew from real misses.** Rule A says files for me use the same numbering as chat. Rule C says comparisons lead with sourced numbers. Rule E says prove it on the real surface before saying done. Rule F says that if my ask is clear, act now. Rule B2, added on 4 December, says that when I correct any bot, the Chief of Staff logs a MISS for that bot the same day, so the weekly review doesn't depend on bots reporting themselves.
