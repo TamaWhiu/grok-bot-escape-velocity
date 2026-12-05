@@ -1,4 +1,4 @@
-# grok-bot-escape-velocity
+# Grok Bot Escape-Velocity
 
 *Private draft for my review. Not yet public.*
 
