@@ -2,7 +2,7 @@
 
 *My first mobile app, and the end of a long stop-start.*
 
-FamilyHub is a private family schedule and data hub for the Whiu household, built with Expo and React Native for iPhone and iPad, with a web build too. The backend is Supabase. Updates ship over the air for JavaScript-only changes, and a new native build is needed only when a native module, permission or plugin changes. The repo is private. These numbers come from the GitHub API, read on 5 December 2026.
+FamilyHub is a private family schedule and data hub for the Whiu household, built with Expo and React Native for iPhone and iPad, with a web build too. The backend is Supabase. Updates ship over the air for JavaScript-only changes, and a new native build is needed only when a native module, permission or plugin changes. The web build is published to an Internet Computer asset canister by the FamilyHub pin and deploy workflow in whiu-icp, so the stack runs end to end from the phone app to crypto hosting. Architect plans the work in Grok Bot and launches Cursor cloud agents that write the code and open the pull requests. The repo is private. These numbers come from the GitHub API, read on 5 December 2026.
 
 ## The numbers
 
@@ -17,7 +17,7 @@ FamilyHub is a private family schedule and data hub for the Whiu household, buil
 - **Span:** 64 days from the first FamilyHub commit to the latest one on 4 December.
 - **Releases.** I don't use GitHub releases or tags. Each release is written up in `docs/releases` in the app repo, 22 notes from 1.3.1 to 1.4.6.
 - **Over-the-air updates** (`ota.yml`): 70 runs, 68 succeeded (97%), from 15 Oct to 4 Dec.
-- **FamilyHub pin and deploy** (a workflow in whiu-icp that publishes the web build): 36 runs, 33 succeeded (92%), from 13 Nov to 4 Dec.
+- **FamilyHub pin and deploy** (a workflow in whiu-icp that publishes the web build to an Internet Computer asset canister): 36 runs, 33 succeeded (92%), from 13 Nov to 4 Dec.
 - **TestFlight builds** (`testflight.yml`): 13 runs, 4 succeeded, from 14 Oct to 4 Dec. This was the hard part. After the GitHub Actions minutes ran short, TestFlight builds moved to Expo's servers.
 - **Workflows in the app repo:** 8, covering over-the-air updates, TestFlight, previews, a simulator proof, a docs guard, a protected-behaviours check and a market-data load.
 

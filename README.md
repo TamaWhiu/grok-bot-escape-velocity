@@ -10,27 +10,31 @@ Every product and tech team I've been part of was reasonably large and held back
 
 I run around 20 Grok Bots: a number of them for family operations, and the key ones for building, which I cover below. With a builder's skill set and an adding-value mindset, Grok Bot is phenomenal. It's a journey.
 
-Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The numbers are on the [FamilyHub page](projects/familyhub.md).
+Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The web build is hosted on the Internet Computer: end to end from the phone app to crypto hosting. Architect plans in Grok Bot and launches Cursor cloud agents that write the FamilyHub code and open the pull requests — 243 merged in 64 days — with CI, over-the-air updates, and pin and deploy after that. The numbers are on the [FamilyHub page](projects/familyhub.md).
 
 Nothing here is a launch announcement. It's a record of what worked, what didn't, and what I'd do again.
 
-## The fleet
+![From stop-start to shipped](images/journey.svg)
 
-Every bot has one job and one manager. I can still talk to any of them directly, and each one can escalate to its manager, to my Chief of Staff, or to both. These are the reporting lines as of 4 December 2026.
+## Grok Bot Fleet
+
+Every bot has one job and one manager. I can still talk to any of them directly, and each one can escalate to its manager, to my Chief of Staff, or to both. These are the reporting lines as of 5 December 2026. Architect plans in Grok Bot and launches Cursor cloud agents to write the code and open the pull requests. The family and other desks are grouped here; this page doesn't include family data.
 
 ```mermaid
 flowchart TD
     T[Tama] --> R[Remy: Chief of Staff and router]
     R --> M[Money]
     R --> A[Architect: design and plans]
-    R --> O[Other desks: YouTube desks, Family, Travel, Dr Eggbot, YouTube Ops]
+    R --> U[UX]
+    R --> O[Family and other desks]
     M --> TR[Trading]
     M --> AS[Assets]
     M --> PR[Property]
-    A --> UX[UX]
     A --> SY[Sync]
     A --> PD[Products]
     A --> NP[News Pipeline]
+    A --> CA[Cursor cloud agents]
+    A -.-> U
 ```
 
 ## The wow moments
@@ -49,7 +53,23 @@ The thing that surprised me most is that the bots are only as good as the rules 
 
 I stopped asking one bot to do everything. A job moves through a loop: design with Architect, build with Cursor agents, check on the real surface, then record what happened. For the YouTube and trading desks I gave the same loop to each one: find the bottleneck, make one move, measure it, and kill it if it doesn't work. Architect's design method for new work is simple: look at what exists, place the new requirement in the existing model first, and add a new process only if nothing fits.
 
-### 3. Failures and pivots
+### 3. Product management with Architect
+
+Product management with Architect went through a few tools before it settled.
+
+1. Grok Bot chat and GitHub issues and docs: too cumbersome.
+2. Grok Bot chat and Pages: they got out of sync. On 30 November Architect parked the Dev Pipeline Page, because it wouldn't stay in sync on its own.
+3. Grok Bot Pages and Miro: still not in sync. We cleaned both boards so the cards matched, but on 30 November the Miro board was still a snapshot, not a live GitHub sync.
+4. Notion: where it landed. On 29 November I asked Architect to test a Notion board against what was on Miro and Pages. That trial became the live dev board, Miro was retired, and Architect keeps it in two-way sync with GitHub.
+
+```mermaid
+flowchart LR
+    A[Grok Bot chat + GitHub] -->|too cumbersome| B[Grok Bot chat + Pages]
+    B -->|got out of sync| C[Grok Bot Pages + Miro]
+    C -->|still not in sync| D[Notion]
+```
+
+### 4. Failures and pivots
 
 Some of my processes didn't stick, and the reasons are useful.
 
@@ -58,14 +78,14 @@ Some of my processes didn't stick, and the reasons are useful.
 - **A Slack canvas for the meeting agenda.** I deleted it on 30 September. The calendar invite became the single copy.
 - **Pages.** I tried Grok Bot Pages for status and money views. The status page was built on 22 October. Since 13 November the rule has been one owner per page, no duplicates, and only the UX bot builds them, from written handoffs. The Pages rulebook and template are now locked files.
 
-### 4. Reusing as much as possible
+### 5. Reusing as much as possible
 
 - **Skills.** Shared skills for restating the problem, checking when things break, building a Page, and leading with the opportunity are loaded by whichever bot needs them.
 - **One shared box.** All the bots work on the same machine, so there's one place for files.
 - **Registers.** A folder of locked specs and handoff notes (about a dozen handoff files, one per bot) means a new bot reads a file instead of asking me to explain again.
 - **Proven, cheap parts.** I tried Azure Kubernetes and Docker pipelines years ago and found them too complex for the value. I now prefer components that are proven, scalable, and free or cheap.
 
-### 5. Refining and preserving tokens
+### 6. Refining and preserving tokens
 
 I watch spend closely.
 
@@ -74,11 +94,11 @@ I watch spend closely.
 - **Token savers.** Scripts that check before waking a bot, handoff files, and a two-retry rule.
 - **Usage board.** A daily usage image posted to the Chief of Staff channel, so I see the pace before the week resets.
 
-### 6. The bots' UX feedback loop
+### 7. The bots' UX feedback loop
 
 The UX bot makes mockups with three options each, in light and dark, for me to pick from. Architect owns the plan and names the releases. Every FamilyHub pull request carries a plain-English summary, screenshots, a table of what is verified on web and what is not yet verified on a native iPhone, and a checklist of eight protected behaviours that must not break. For example, a pull request on 4 December moved the What's On switch on iPhone into the header, with a short device check for me to run on my phone. My feedback goes back into the next mockup round.
 
-### 7. Finding bottlenecks
+### 8. Finding bottlenecks
 
 The bots are good at finding the constraint, as long as I ask for the number.
 
@@ -86,14 +106,39 @@ The bots are good at finding the constraint, as long as I ask for the number.
 - **Database size.** The family database is on a free plan with a 500 MB limit. For the news pipeline, the design had to prove it would fit in the 425 MB that was free on 4 December.
 - **X reads.** The shared X search allows 1,000 reads a day and 30 a minute, so the news collector was designed around calls, not posts.
 
-### 8. Culminating in FamilyHub
+### 9. Culminating in FamilyHub
 
-I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. See [projects/familyhub.md](projects/familyhub.md).
+I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. Architect plans the work in Grok Bot; Cursor cloud agents write the code and open the PRs. See [projects/familyhub.md](projects/familyhub.md).
 
 ## What's next
 
-1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December. See [projects/next.md](projects/next.md).
-2. **Tuhipa:** the app I've been trying to build for years, planned after FamilyHub.
+1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December and, as of 15:22 SGT on 5 December, had kept 152 items from 40 X handles and 4 RSS feeds. See [projects/next.md](projects/next.md).
+
+![News Pipeline design](images/news-pipeline.svg)
+
+```mermaid
+flowchart TD
+    SRC[Sources: X handles, RSS, X queries, websites, APIs, YouTube]
+    COL[Collector: housekeeping]
+    SB[Supabase: staged excerpts]
+    NS[Notion: News Sources and Contracts]
+    RUL[Rules engine]
+    DESKS[Desks: Money, QNT, KOL]
+    OUT[Daily Notion output]
+    FB[Feedback: useful or noise]
+    SRC --> COL
+    NS --> COL
+    COL --> SB
+    SB --> RUL
+    NS --> RUL
+    RUL --> DESKS
+    RUL --> OUT
+    DESKS --> FB
+```
+
+2. **Tuhipa:** the app I've been trying to build for years, planned after FamilyHub. The early Tuhipa app took forever and only ever ran locally with Expo, while FamilyHub shipped to TestFlight in 64 days. There's a video of that early version on [tuhipa.com](https://www.tuhipa.com).
+
+![An early Tuhipa app screen. Faces and names are blurred.](images/tuhipa-before.svg)
 
 ## About the data here
 
