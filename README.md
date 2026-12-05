@@ -1,0 +1,100 @@
+# grok-bot-escape-velocity
+
+*Private draft for my review. Not yet public.*
+
+I'm Tama, a developer and business person based in Singapore, and older than most people building with AI agents. I started in technology on the infrastructure side, then moved into development with Classic ASP, ASP.NET, SQL Server and SharePoint. As a Solution Architect and later an Enterprise Architect, working directly with the business in the finance industry, I was always looking for technology that helps a business and adds value, not just a shiny new Flux Capacitor.
+
+That carried on into my personal projects. I explored React, newer frameworks, CI pipelines and hosting options like Kubernetes. But too often they took more time to build and put up barriers instead of adding value: more to learn, and no giant leaps forward. So I stopped.
+
+Every product and tech team I've been part of was reasonably large and held back by one barrier or another. So while I had high hopes for Grok Bot, I was sceptical. All I can say is wow. The productivity is through the bloody roof! I have never iterated, failed, pivoted, delivered, learnt and looped like this.
+
+I run around 20 Grok Bots: a number of them for family operations, and the key ones for building, which I cover below. With a builder's skill set and an adding-value mindset, Grok Bot is phenomenal. It's a journey.
+
+Building has been awesome, and it led to **FamilyHub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The numbers are on the [FamilyHub page](projects/familyhub.md).
+
+Nothing here is a launch announcement. It's a record of what worked, what didn't, and what I'd do again.
+
+## The fleet
+
+Every bot has one job and one manager. I can still talk to any of them directly, and each one can escalate to its manager, to my Chief of Staff, or to both. These are the reporting lines as of 4 December 2026.
+
+```mermaid
+flowchart TD
+    T[Tama] --> R[Remy: Chief of Staff and router]
+    R --> M[Money]
+    R --> A[Architect: design and plans]
+    R --> O[Other desks: YouTube desks, Family, Travel, Dr Eggbot, YouTube Ops]
+    M --> TR[Trading]
+    M --> AS[Assets]
+    M --> PR[Property]
+    A --> UX[UX]
+    A --> SY[Sync]
+    A --> PD[Products]
+    A --> NP[News Pipeline]
+```
+
+## The wow moments
+
+### 1. Documentation and governance came first
+
+The thing that surprised me most is that the bots are only as good as the rules I write down.
+
+- **Tama Brief Standard.** One note that every bot follows when it writes to me. It started as v1.2 on 19 October and is now v1.8, locked on 4 December. It asks every message to open with the bot's read of what I need, put the items that need me first, number everything the same way, and end with one next action. I review it every Friday morning.
+- **Rules grew from real misses.** Rule A says files for me use the same numbering as chat. Rule C says comparisons lead with sourced numbers. Rule E says prove it on the real surface before saying done. Rule F says that if my ask is clear, act now. Rule B2, added on 4 December, says that when I correct any bot, the Chief of Staff logs a MISS for that bot the same day, so the weekly review doesn't depend on bots reporting themselves.
+- **Bridge notes.** The Grok chat side and the bots talk through a bridge note with a fixed message envelope (from, type, topic, id) and named bot-to-bot channels. Secrets never go in those channels.
+- **Chief of Staff routing.** On 8 October I formalised the reporting lines above and sent all the bots one standing brief: bring solutions, not blockers.
+- **Weekly bot review.** Each Friday my Chief of Staff compiles the review from the shared memory and journals. Each bot logs its own slips as "MISS: what, date".
+
+### 2. Cycling through workflows with bots
+
+I stopped asking one bot to do everything. A job moves through a loop: design with Architect, build with Cursor agents, check on the real surface, then record what happened. For the YouTube and trading desks I gave the same loop to each one: find the bottleneck, make one move, measure it, and kill it if it doesn't work. Architect's design method for new work is simple: look at what exists, place the new requirement in the existing model first, and add a new process only if nothing fits.
+
+### 3. Failures and pivots
+
+Some of my processes didn't stick, and the reasons are useful.
+
+- **Crawling screens costs too much.** On 7 September I stopped a crawl of old OneNote pages because the token cost was out of proportion. I exported and pasted the key pages instead.
+- **Miro and Notion.** Miro boards are readable, but sticky notes come back to the bot as a picture of the board, which is hard to work from. A Notion page is easier for a bot to read. But I found Notion and Obsidian clunky for my own 12-month to 5-year planning board, so I kept Miro for that one visual board and linked out to the detail.
+- **A Slack canvas for the meeting agenda.** I deleted it on 30 September. The calendar invite became the single copy.
+- **Pages.** I tried Grok Bot Pages for status and money views. The status page was built on 22 October. Since 13 November the rule has been one owner per page, no duplicates, and only the UX bot builds them, from written handoffs. The Pages rulebook and template are now locked files.
+
+### 4. Reusing as much as possible
+
+- **Skills.** Shared skills for restating the problem, checking when things break, building a Page, and leading with the opportunity are loaded by whichever bot needs them.
+- **One shared box.** All the bots work on the same machine, so there's one place for files.
+- **Registers.** A folder of locked specs and handoff notes (about a dozen handoff files, one per bot) means a new bot reads a file instead of asking me to explain again.
+- **Proven, cheap parts.** I tried Azure Kubernetes and Docker pipelines years ago and found them too complex for the value. I now prefer components that are proven, scalable, and free or cheap.
+
+### 5. Refining and preserving tokens
+
+I watch spend closely.
+
+- **Size labels.** Since 10 September every piece of work gets a Small, Medium, Large or XL label with a reason before it starts. I ask for my go-ahead before Large or XL work when on-demand spend is a concern.
+- **Paste over crawl.** After one costly Studio crawl on 10 September, when weekly usage was already at 28% on day 1, I set a rule: prefer a paste, screenshot or export over a crawl, and hard-kill any desktop session that runs past three minutes.
+- **Token savers.** Scripts that check before waking a bot, handoff files, and a two-retry rule.
+- **Usage board.** A daily usage image posted to the Chief of Staff channel, so I see the pace before the week resets.
+
+### 6. The bots' UX feedback loop
+
+The UX bot makes mockups with three options each, in light and dark, for me to pick from. Architect owns the plan and names the releases. Every FamilyHub pull request carries a plain-English summary, screenshots, a table of what is verified on web and what is not yet verified on a native iPhone, and a checklist of eight protected behaviours that must not break. For example, a pull request on 4 December moved the What's On switch on iPhone into the header, with a short device check for me to run on my phone. My feedback goes back into the next mockup round.
+
+### 7. Finding bottlenecks
+
+The bots are good at finding the constraint, as long as I ask for the number.
+
+- **GitHub Actions minutes.** 1,800 of 2,000 minutes were used by 4 December. About 1,100 came from two FamilyHub workflows on macOS runners, which bill at 10 times. On 4 December I locked new rules: no macOS builds on GitHub Actions, check the minutes left before any build, no blind retries, and batch web deploys.
+- **Database size.** The family database is on a free plan with a 500 MB limit. For the news pipeline, the design had to prove it would fit in the 425 MB that was free on 4 December.
+- **X reads.** The shared X search allows 1,000 reads a day and 30 a minute, so the news collector was designed around calls, not posts.
+
+### 8. Culminating in FamilyHub
+
+I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. See [projects/familyhub.md](projects/familyhub.md).
+
+## What's next
+
+1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December. See [projects/next.md](projects/next.md).
+2. **Tuhipa:** the app I've been trying to build for years, planned after FamilyHub.
+
+## About the data here
+
+The numbers come from the GitHub API and the notes my bots keep. I've left out secrets, account identifiers and family details. The screenshots come from the app's own web build with market data only, and each one says so.
