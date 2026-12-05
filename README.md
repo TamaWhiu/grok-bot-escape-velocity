@@ -10,7 +10,7 @@ Every product and tech team I've been part of was reasonably large and held back
 
 I run around 20 Grok Bots: a number of them for family operations, and the key ones for building, which I cover below. With a builder's skill set and an adding-value mindset, Grok Bot is phenomenal. It's a journey.
 
-Building has been awesome, and it led to **FamilyHub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The numbers are on the [FamilyHub page](projects/familyhub.md).
+Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The numbers are on the [FamilyHub page](projects/familyhub.md).
 
 Nothing here is a launch announcement. It's a record of what worked, what didn't, and what I'd do again.
 
