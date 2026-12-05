@@ -140,6 +140,14 @@ flowchart TD
 
 ![An early Tuhipa app screen. Faces and names are blurred.](images/tuhipa-before.svg)
 
+## Take aways
+
+1. **Think big, be purposeful.** Know the value you're after before you build.
+2. **Velocity is the real surprise.** Grok Bot and Cursor work at machine speed, so the loop from idea to delivery can be extremely quick. That means your guardrails and governance need to be in place from the start, not bolted on later.
+3. **Follow Lauren Tan ([@poteto](https://x.com/poteto)).** Her pstack plugin and her way of working with agents shaped how I build.
+4. **Use Dr Eggbot, and minimise bots.** Design each bot for one tight job, and don't add a bot when an existing one can take the work.
+5. **Keep reflecting and question everything.** That includes the bots, the rules and me.
+
 ## About the data here
 
 The numbers come from the GitHub API and the notes my bots keep. I've left out secrets, account identifiers and family details. The screenshots come from the app's own web build with market data only, and each one says so.
