@@ -145,6 +145,18 @@ flowchart TD
     CHK --> N["Notion card ticked Checked and moved to Done"]
 ```
 
+## Decisions I'd defend
+
+FamilyHub has 13 architecture decision records; these are the five I'd defend in a review. The fuller table is on the [FamilyHub page](project-familyhub.md#decisions-id-defend).
+
+| Decision | Options weighed | Why | Cost I accepted | Record |
+| --- | --- | --- | --- | --- |
+| Supabase Free as the online database, 8 Oct | Cosmos DB free; Xano free | Built-in Apple sign-in, Postgres row-level security, and a Singapore region | A 500 MB cap, a pause after about 7 days idle, and no backups, so I planned a weekly pg_dump | rule |
+| Sync is the only writer of household item tables, money, Places, document file keys, and task list columns; dry-run by default, 13 Oct | The phone as a writer; live writes by default | Those rows are copies of another system. If the phone could insert them, the phone and Sync would disagree about who last wrote the row | An adult insert of money is refused. `--apply` is the only write mode | ADR-0009 |
+| iOS builds with no Mac | Expo cloud for the iOS compile; then GitHub macOS runners for the simulator; then a 4 Dec rule to move off macOS | I don't have a Mac. GitHub macOS minutes bill at 10 times, and by 4 Dec about 1,100 of the 1,800 minutes used had come from the TestFlight and simulator workflows | Those macOS minutes, then locking those GitHub workflows off and sending the builds to Expo | rule |
+| News stored as an excerpt plus a link, not full text | Full text; excerpt plus link; link only | An excerpt row was about 619 bytes, or about 8.46 MB per 90 days, against 425 MB free on a 500 MB cap. Full text risked 803 MB a year. Link only would make desks open every link | No full article in the store | News Pipeline ADR-001 |
+| Web deploys batched, at most one a day | Many small pin-and-deploy runs | The 4 Dec rule is to batch those runs instead of many small ones | A web change can wait until the next batched deploy | rule |
+
 ## What's next
 
 1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December and, as of 15:22 SGT on 5 December, had kept 152 items from 40 X handles and 4 RSS feeds. See [project-next.md](project-next.md).
