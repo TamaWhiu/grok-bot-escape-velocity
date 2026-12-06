@@ -10,7 +10,7 @@ Every product and tech team I've been part of was reasonably large and held back
 
 I run around 20 Grok Bots: a number of them for family operations, and the key ones for building, which I cover below. With a builder's skill set and an adding-value mindset, Grok Bot is phenomenal. It's a journey.
 
-Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The web build is hosted on the Internet Computer: end to end from the phone app to crypto hosting. Architect plans in Grok Bot and launches Cursor cloud agents that write the FamilyHub code and open the pull requests — 243 merged in 64 days — with CI, over-the-air updates, and pin and deploy after that. The numbers are on the [FamilyHub page](projects/familyhub.md).
+Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The web build is hosted on the Internet Computer: end to end from the phone app to crypto hosting. Architect plans in Grok Bot and launches Cursor cloud agents that write the FamilyHub code and open the pull requests — 243 merged in 64 days — with CI, over-the-air updates, and pin and deploy after that. The numbers are on the [FamilyHub page](project-familyhub.md).
 
 Nothing here is a launch announcement. It's a record of what worked, what didn't, and what I'd do again.
 
@@ -108,11 +108,11 @@ The bots are good at finding the constraint, as long as I ask for the number.
 
 ### 9. Culminating in FamilyHub
 
-I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. Architect plans the work in Grok Bot; Cursor cloud agents write the code and open the PRs. See [projects/familyhub.md](projects/familyhub.md).
+I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. Architect plans the work in Grok Bot; Cursor cloud agents write the code and open the PRs. See [project-familyhub.md](project-familyhub.md).
 
 ## What's next
 
-1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December and, as of 15:22 SGT on 5 December, had kept 152 items from 40 X handles and 4 RSS feeds. See [projects/next.md](projects/next.md).
+1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December and, as of 15:22 SGT on 5 December, had kept 152 items from 40 X handles and 4 RSS feeds. See [project-next.md](project-next.md).
 
 ![News Pipeline design](images/news-pipeline.svg)
 
@@ -123,7 +123,7 @@ flowchart TD
     SB[Supabase: staged excerpts]
     NS[Notion: News Sources and Contracts]
     RUL[Rules engine]
-    DESKS[Desks: Money, QNT, KOL]
+    DESKS[Money brief, Tama Daily, KOL (QNT on demand)]
     OUT[Daily Notion output]
     FB[Feedback: useful or noise]
     SRC --> COL
