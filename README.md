@@ -75,9 +75,9 @@ I stopped asking one bot to do everything. A job moves through a loop: design wi
 Product management with Architect went through a few tools before it settled.
 
 1. Grok Bot chat and GitHub issues and docs: too cumbersome.
-2. Grok Bot chat and Pages: they got out of sync. On 30 November Architect parked the Dev Pipeline Page, because it wouldn't stay in sync on its own.
+2. Grok Bot chat and Pages: they got out of sync. On 30 November Architect retired the Dev Pipeline Page to a pointer, because it wouldn't stay in sync on its own.
 3. Grok Bot Pages and Miro: still not in sync. We cleaned both boards so the cards matched, but on 30 November the Miro board was still a snapshot, not a live GitHub sync.
-4. Notion: where it landed. On 29 November I asked Architect to test a Notion board against what was on Miro and Pages. That trial became the live dev board, Miro was retired, and Architect keeps it in two-way sync with GitHub.
+4. Notion: where the dev board landed, on 30 November. Notion was already in use for ops from 25 September. Miro was retired as the dev board and is kept only for long-range planning. Architect keeps the Notion board in step with GitHub.
 
 ```mermaid
 flowchart LR

@@ -54,4 +54,6 @@ The trial was shortened to 1 to 3 days on 4 December, with a report after day 1.
 
 ## 2. Tuhipa
 
-Tuhipa is a family-connection app I've been trying to build for years, aimed first at Māori families ("Connecting family on their cultural journey"). It is planned after FamilyHub, and the repos go back to 2017. The current scope is **TBC**.
+Tuhipa is a family-connection app I've been trying to build for years, aimed first at Māori families ("Connecting family on their cultural journey"). It is planned after FamilyHub, and the repos go back to 2017.
+
+The rebuild is docs-first: a dedicated repo of feature packs and architecture decision records, which agents then implement from. A two-pass archaeology of the 2022 app came first — a UI checklist, then an agent scoring each feature Found, Partial or Missing. Cosmos and GetStream were named in earlier archives, but that pass did not establish them as live in the 2022 app.
