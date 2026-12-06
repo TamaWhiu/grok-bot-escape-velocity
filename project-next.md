@@ -16,14 +16,14 @@
 
 ```mermaid
 flowchart TD
-    SRC[Sources: X handles, RSS, X queries, websites, APIs, YouTube]
-    COL[Collector: housekeeping]
-    SB[Supabase: staged excerpts]
-    NS[Notion: News Sources and Contracts]
-    RUL[Rules engine]
-    DESKS[Money brief, Tama Daily, KOL (QNT on demand)]
-    OUT[Daily Notion output]
-    FB[Feedback: useful or noise]
+    SRC["Sources: X handles, RSS, X queries, websites, APIs, YouTube"]
+    COL["Collector: housekeeping"]
+    SB["Supabase: staged excerpts"]
+    NS["Notion: News Sources and Contracts"]
+    RUL["Rules engine"]
+    DESKS["Money brief, Tama Daily, KOL (QNT on demand)"]
+    OUT["Daily Notion output"]
+    FB["Feedback: useful or noise"]
     SRC --> COL
     NS --> COL
     COL --> SB

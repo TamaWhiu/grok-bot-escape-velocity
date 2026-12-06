@@ -23,11 +23,11 @@ Every bot has one job and one manager. I can still talk to any of them directly,
 ```mermaid
 flowchart TD
     T[Tama]
-    T --> R[Remy: Chief of Staff and router]
-    T --> E[Dr Eggbot: builder of new bots]
+    T --> R["Remy: Chief of Staff and router"]
+    T --> E["Dr Eggbot: builder of new bots"]
     subgraph fleet[Fleet]
         M[Money]
-        A[Architect: design and plans]
+        A["Architect: design and plans"]
         O[Family and other desks]
         TR[Trading]
         AS[Assets]
@@ -165,14 +165,14 @@ FamilyHub has 13 architecture decision records; these are the five I'd defend in
 
 ```mermaid
 flowchart TD
-    SRC[Sources: X handles, RSS, X queries, websites, APIs, YouTube]
-    COL[Collector: housekeeping]
-    SB[Supabase: staged excerpts]
-    NS[Notion: News Sources and Contracts]
-    RUL[Rules engine]
-    DESKS[Money brief, Tama Daily, KOL (QNT on demand)]
-    OUT[Daily Notion output]
-    FB[Feedback: useful or noise]
+    SRC["Sources: X handles, RSS, X queries, websites, APIs, YouTube"]
+    COL["Collector: housekeeping"]
+    SB["Supabase: staged excerpts"]
+    NS["Notion: News Sources and Contracts"]
+    RUL["Rules engine"]
+    DESKS["Money brief, Tama Daily, KOL (QNT on demand)"]
+    OUT["Daily Notion output"]
+    FB["Feedback: useful or noise"]
     SRC --> COL
     NS --> COL
     COL --> SB
