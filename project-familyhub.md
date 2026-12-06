@@ -4,6 +4,8 @@
 
 FamilyHub is a private family schedule and data hub for my household, built with Expo and React Native for iPhone and iPad, with a web build too. The backend is Supabase. Updates ship over the air for JavaScript-only changes, and a new native build is needed only when a native module, permission or plugin changes. The web build is published to an Internet Computer asset canister by the FamilyHub pin and deploy workflow in whiu-icp, so the stack runs end to end from the phone app to crypto hosting. Architect plans the work in Grok Bot and launches Cursor cloud agents that write the code and open the pull requests. The repo is private. These numbers come from the GitHub API, read on 5 December 2026.
 
+![FamilyHub screens (details softened)](images/familyhub-collage.png)
+
 ## The numbers
 
 | | FamilyHub app | whiu-icp (website, deploy and pin) |
