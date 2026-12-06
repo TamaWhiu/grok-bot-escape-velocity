@@ -127,6 +127,24 @@ The bots are good at finding the constraint, as long as I ask for the number.
 
 I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. Architect plans the work in Grok Bot; Cursor cloud agents write the code and open the PRs. See [project-familyhub.md](project-familyhub.md).
 
+How a change ships, in short. The full notes are on the [FamilyHub page](project-familyhub.md#how-a-change-ships).
+
+```mermaid
+flowchart TD
+    T[Tama asks] --> B["Architect brief: restate the problem; proof required"]
+    B --> C[Cursor cloud agent]
+    C --> P["PR with a proof table and the 8 protected behaviours"]
+    P --> CI[CI]
+    CI --> M[Merge]
+    M --> OTA["OTA update for JS-only changes"]
+    M --> TF["TestFlight build for native changes"]
+    M --> PIN["whiu-icp FamilyHub pin and deploy for the web"]
+    OTA --> CHK[Tama checks on his phone]
+    TF --> CHK
+    PIN --> CHK
+    CHK --> N["Notion card ticked Checked and moved to Done"]
+```
+
 ## What's next
 
 1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December and, as of 15:22 SGT on 5 December, had kept 152 items from 40 X handles and 4 RSS feeds. See [project-next.md](project-next.md).

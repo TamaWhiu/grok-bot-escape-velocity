@@ -21,6 +21,30 @@ FamilyHub is a private family schedule and data hub for my household, built with
 - **TestFlight builds** (`testflight.yml`): 13 runs, 4 succeeded, from 14 Oct to 4 Dec. First iPhone build 14 Oct, 13 days after the first commit on 1 Oct. This was the hard part. They ran on GitHub macOS runners; on 4 Dec I locked a rule to move them to Expo.
 - **Workflows in the app repo:** 8, covering over-the-air updates, TestFlight, previews, a simulator proof, a docs guard, a protected-behaviours check and a market-data load.
 
+### How a change ships
+
+Tama asks, Architect writes a brief that restates the problem and says what proof is required, a Cursor cloud agent opens a pull request with a proof table and the eight protected behaviours, then CI, then merge. After merge, the change takes one of three routes: an over-the-air update for JavaScript-only changes, a TestFlight build for native changes, or the whiu-icp FamilyHub pin and deploy workflow for the web. All three end with Tama checking on his phone, after which the Notion card is ticked Checked and moved to Done.
+
+```mermaid
+flowchart TD
+    T[Tama asks] --> B["Architect brief: restate the problem; proof required"]
+    B --> C[Cursor cloud agent]
+    C --> P["PR with a proof table and the 8 protected behaviours"]
+    P --> CI[CI]
+    CI --> M[Merge]
+    M --> OTA["OTA update for JS-only changes"]
+    M --> TF["TestFlight build for native changes"]
+    M --> PIN["whiu-icp FamilyHub pin and deploy for the web"]
+    OTA --> CHK[Tama checks on his phone]
+    TF --> CHK
+    PIN --> CHK
+    CHK --> N["Notion card ticked Checked and moved to Done"]
+```
+
+- **Pin:** a manual workflow that takes a full commit SHA, checks the commit is on master, records it, then deploys that exact build to the ICP canister.
+- **OTA vs native:** decided by a runtime fingerprint check (see FamilyHub PRs #249 and #250).
+- **Proof table:** [PR #250](https://github.com/TamaWhiu/FamilyHub/pull/250) is an example: its verdict table marked iPhone and iPad NOT VERIFIED until a human checked on a device.
+
 ## What it does
 
 - A What's On list and Planner for the household's schedule.
