@@ -22,19 +22,36 @@ Every bot has one job and one manager. I can still talk to any of them directly,
 
 ```mermaid
 flowchart TD
-    T[Tama] --> R[Remy: Chief of Staff and router]
-    R --> M[Money]
-    R --> A[Architect: design and plans]
-    R --> U[UX]
-    R --> O[Family and other desks]
-    M --> TR[Trading]
-    M --> AS[Assets]
-    M --> PR[Property]
-    A --> SY[Sync]
-    A --> PD[Products]
-    A --> NP[News Pipeline]
-    A --> CA[Cursor cloud agents]
-    A -.-> U
+    T[Tama]
+    T --> R[Remy: Chief of Staff and router]
+    T --> E[Dr Eggbot: builder of new bots]
+    subgraph fleet[Fleet]
+        M[Money]
+        A[Architect: design and plans]
+        O[Family and other desks]
+        TR[Trading]
+        AS[Assets]
+        PR[Property]
+        SY[Sync]
+        PD[Products]
+        NP[News Pipeline]
+        U[UX]
+        CA([Cursor cloud agents Architect launches])
+    end
+    R --> M
+    R --> A
+    R --> O
+    M --> TR
+    M --> AS
+    M --> PR
+    A --> SY
+    A --> PD
+    A --> NP
+    A --> U
+    A --> CA
+    E -.->|designs bots| fleet
+    classDef cursorAgents fill:#1b1913,stroke:#c4a2f5,color:#f4f1ea,stroke-width:2px
+    class CA cursorAgents
 ```
 
 ## The wow moments
