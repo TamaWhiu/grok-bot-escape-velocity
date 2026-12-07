@@ -131,9 +131,9 @@ The bots are good at finding the constraint, as long as I ask for the number.
 
 **⏭️ After that: Tuhipa.** The family app I've been trying to build for years. The early version only ever ran locally; now the method is proven. → [Tuhipa](project-next.md#2-tuhipa)
 
-## Decisions I'd defend
+## Key decisions and drivers
 
-FamilyHub has 13 architecture decision records; these are the five I'd defend in a review. The fuller table is on the [FamilyHub page](project-familyhub.md#decisions-id-defend).
+FamilyHub has 13 architecture decision records; these are five of the key ones and what drove them. The fuller table is on the [FamilyHub page](project-familyhub.md#key-decisions-and-drivers).
 
 | Decision | Options weighed | Why | Cost I accepted | Record |
 | --- | --- | --- | --- | --- |
