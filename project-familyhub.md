@@ -73,3 +73,4 @@ With a family in 3 different countries, Family Hub keeps our schedule and data i
 1. A pull request needs proof, not just a diff. Each one carries screenshots and a table of what is verified.
 2. Over-the-air first. Most changes are JavaScript only, so they ship without a new build.
 3. Write the rules down, then let the bots follow them. Eight protected behaviours and a docs guard catch regressions before I do.
+4. I'm still learning.
