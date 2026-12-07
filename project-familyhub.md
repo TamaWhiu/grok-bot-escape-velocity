@@ -61,20 +61,12 @@ Family Hub has 13 architecture decision records; these are five of the key ones 
 
 ## What it does
 
+With a family in 3 different countries, Family Hub keeps our schedule and data in one private place.
+
 - A What's On list and Planner for the household's schedule.
 - Tabs for What's On, Family and Places, plus a profile. Documents, Portfolio and Macro sit under Family; Trips and Property sit under Places.
-- A plain-English Market and Macro view (the screenshots below are from an October web build; the tab layout has changed since).
+- A plain-English Market and Macro view.
 - Sign in with Apple, with the Supabase backend behind it.
-
-## Screenshots
-
-These come from the app's web build (a web approximation, not native iOS) and show market data only. No family data is in them.
-
-![Market tab, signals in plain English](images/market-signals.svg)
-
-![Macro tab](images/macro.svg)
-
-![The in-app explainer for chart signals](images/chart-signals-explainer.svg)
 
 ## What I learned
 
