@@ -1,14 +1,14 @@
-# FamilyHub
+# Family Hub
 
 *My first mobile app, and the end of a long stop-start.*
 
-FamilyHub is a private family schedule and data hub for my household, built with Expo and React Native for iPhone and iPad, with a web build too. The backend is Supabase. Updates ship over the air for JavaScript-only changes, and a new native build is needed only when a native module, permission or plugin changes. The web build is published to an Internet Computer asset canister by the FamilyHub pin and deploy workflow in whiu-icp, so the stack runs end to end from the phone app to crypto hosting. Architect plans the work in Grok Bot and launches Cursor cloud agents that write the code and open the pull requests. The repo is private. These numbers come from the GitHub API, read on 5 December 2026.
+Family Hub is a private family schedule and data hub for my household, built with Expo and React Native for iPhone and iPad, with a web build too. The backend is Supabase. Updates ship over the air for JavaScript-only changes, and a new native build is needed only when a native module, permission or plugin changes. The web build is published to an Internet Computer asset canister by the FamilyHub pin and deploy workflow in whiu-icp, so the stack runs end to end from the phone app to crypto hosting. Architect plans the work in Grok Bot and launches Cursor cloud agents that write the code and open the pull requests. The repo is private. These numbers come from the GitHub API, read on 5 December 2026.
 
-![FamilyHub screens (details softened)](images/familyhub-collage.svg)
+![Family Hub screens (details softened)](images/familyhub-collage.svg)
 
 ## The numbers
 
-| | FamilyHub app | whiu-icp (website, deploy and pin) |
+| | Family Hub app (`FamilyHub` repo) | whiu-icp (website, deploy and pin) |
 |---|---|---|
 | First commit | 1 Oct 2026 (a blank Expo template) | 25 Aug 2024 |
 | Latest activity | 4 Dec 2026 | 4 Dec 2026 |
@@ -16,7 +16,7 @@ FamilyHub is a private family schedule and data hub for my household, built with
 | Merged pull requests | 243 | 53 |
 | GitHub releases and tags | 0 and 0 | 0 and 0 |
 
-- **Span:** 64 days from the first FamilyHub commit to the latest one on 4 December.
+- **Span:** 64 days from the first Family Hub commit to the latest one on 4 December.
 - **Releases.** I don't use GitHub releases or tags. Each release is written up in `docs/releases` in the app repo, 22 notes from 1.3.1 to 1.4.6.
 - **Over-the-air updates** (`ota.yml`): 70 runs, 68 succeeded (97%), from 15 Oct to 4 Dec.
 - **FamilyHub pin and deploy** (a workflow in whiu-icp that publishes the web build to an Internet Computer asset canister): 36 runs, 33 succeeded (92%), from 13 Nov to 4 Dec.
@@ -25,11 +25,11 @@ FamilyHub is a private family schedule and data hub for my household, built with
 
 ### How a change ships
 
-Tama asks, Architect writes a brief that restates the problem and says what proof is required, a Cursor cloud agent opens a pull request with a proof table and the eight protected behaviours, then CI, then merge. After merge, the change takes one of three routes: an over-the-air update for JavaScript-only changes, a TestFlight build for native changes, or the whiu-icp FamilyHub pin and deploy workflow for the web. All three end with Tama checking on his phone, after which the Notion card is ticked Checked and moved to Done.
+I ask, Architect writes a brief that restates the problem and says what proof is required, a Cursor cloud agent opens a pull request with a proof table and the eight protected behaviours, then CI, then merge. After merge, the change takes one of three routes: an over-the-air update for JavaScript-only changes, a TestFlight build for native changes, or the whiu-icp FamilyHub pin and deploy workflow for the web. All three end with me checking on my phone, after which the Notion card is ticked Checked and moved to Done.
 
 ```mermaid
 flowchart TD
-    T[Tama asks] --> B["Architect brief: restate the problem; proof required"]
+    T[I ask] --> B["Architect brief: restate the problem; proof required"]
     B --> C[Cursor cloud agent]
     C --> P["PR with a proof table and the 8 protected behaviours"]
     P --> CI[CI]
@@ -37,19 +37,19 @@ flowchart TD
     M --> OTA["OTA update for JS-only changes"]
     M --> TF["TestFlight build for native changes"]
     M --> PIN["whiu-icp FamilyHub pin and deploy for the web"]
-    OTA --> CHK[Tama checks on his phone]
+    OTA --> CHK[I check on my phone]
     TF --> CHK
     PIN --> CHK
     CHK --> N["Notion card ticked Checked and moved to Done"]
 ```
 
 - **Pin:** a manual workflow that takes a full commit SHA, checks the commit is on master, records it, then deploys that exact build to the ICP canister.
-- **OTA vs native:** decided by a runtime fingerprint check (see FamilyHub PRs #249 and #250).
-- **Proof table:** [PR #250](https://github.com/TamaWhiu/FamilyHub/pull/250) is an example: its verdict table marked iPhone and iPad NOT VERIFIED until a human checked on a device.
+- **OTA vs native:** decided by a runtime fingerprint check (see app repo PRs #249 and #250).
+- **Proof table:** PR #250 in the private app repo is an example: its verdict table marked iPhone and iPad NOT VERIFIED until a human checked on a device.
 
 ## Key decisions and drivers
 
-FamilyHub has 13 architecture decision records; these are five of the key ones and what drove them.
+Family Hub has 13 architecture decision records; these are five of the key ones and what drove them.
 
 | Decision | Options weighed | Why | Cost I accepted | Record |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ FamilyHub has 13 architecture decision records; these are five of the key ones a
 | Sync is the only writer of the household item tables, money, Places, document file keys, and task list columns. The phone selects. The writer's default is a dry run. `--apply` is the only write mode. Locked 13 Oct. | The phone as a writer of those rows; live writes by default | Those rows are copies of another system. If the phone could insert them, the phone and Sync would disagree about who last wrote the row | An adult insert of money is refused. Writes wait for an explicit `--apply`. Later, calendar-sync became the only writer of one To Do source (ADR-0012, 29 Oct), and a narrow official-macro exception was approved on 27 Nov. The phone is still not a writer of those tables | ADR-0009 |
 | iOS builds with no Mac | Expo cloud (EAS Build and EAS Submit, which GitHub Actions has called since the first TestFlight run on 14 Oct); then GitHub macOS runners for the simulator job; then a 4 Dec rule that TestFlight and simulator builds go to Expo and the GitHub macOS workflows stay disabled | I don't have a Mac. GitHub macOS minutes bill at 10 times. By 4 Dec, 1,800 of 2,000 minutes were used, and about 1,100 of those came from the TestFlight and simulator-proof workflows on macOS | Those billed macOS minutes, then locking the GitHub macOS workflows off and moving the builds to Expo | rule |
 | News stored as an excerpt plus a link, not full text. Locked 5 Dec. | Full text; excerpt plus link; link only | An excerpt-only row averaged about 619 bytes. At the shadow-run rate as of 7 Dec 2026 11:20 SGT, shadow run in progress, final report due 7 Dec evening, that is about 4.17 MB per 90 days, which fits against 425 MB free on a 500 MB cap. Keeping full article text was the real risk to the cap (803 MB a year in the high case). Link only would be smaller, but desks would have to open every link to judge an item | No full article in the store. Desks get enough to read, plus the link to go further | News Pipeline ADR-001 |
-| Web deploys batched, at most one a day | Many small pin-and-deploy runs | On 4 Dec I locked a rule to batch pin-and-deploy runs instead of many small ones. The capacity watch treats more than one FamilyHub web deploy on the same day as a miss | A web change can wait until the next batched deploy | rule |
+| Web deploys batched, at most one a day | Many small pin-and-deploy runs | On 4 Dec I locked a rule to batch pin-and-deploy runs instead of many small ones. The capacity watch treats more than one Family Hub web deploy on the same day as a miss | A web change can wait until the next batched deploy | rule |
 
 ## What it does
 
