@@ -125,7 +125,7 @@ The bots are good at finding the constraint, as long as I ask for the number.
 
 **✅ Shipped: Family Hub.** My first mobile app after a decade of stop-start. A blank Expo project on 1 October, then 243 merged pull requests in 64 days, with over-the-air updates, TestFlight, and web hosting on the Internet Computer. Architect plans the work in Grok Bot and Cursor cloud agents write the code. → [How it was built and shipped](project-familyhub.md)
 
-**🔄 Next: News Pipeline.** One collector, one set of rules and one daily output for the whole bot fleet. The shadow run started on 4 December and, as of 7 Dec 2026 11:20 SGT, had kept 222 items with 0 errors. → [Design and numbers](project-next.md)
+**🔄 Next: News Pipeline.** One collector, one set of rules and one daily output for the whole bot fleet. The shadow run started on 4 December. Final 4–7 Dec shadow run: 235 items kept (~59 a day) with 0 errors. The Collector went live on 7 December. → [Design and numbers](project-next.md)
 
 **⏭️ After that: Tuhipa.** The family app I've been trying to build for years. The early version only ever ran locally; now the method is proven. → [Tuhipa](project-next.md#2-tuhipa)
 
@@ -138,7 +138,7 @@ FamilyHub has 13 architecture decision records; these are five of the key ones a
 | Supabase Free as the online database, 8 Oct | Cosmos DB free; Xano free | Built-in Apple sign-in, Postgres row-level security, and a Singapore region | A 500 MB cap, a pause after about 7 days idle, and no backups, so I planned a weekly pg_dump | rule |
 | Sync is the only writer of household item tables, money, Places, document file keys, and task list columns; dry-run by default, 13 Oct | The phone as a writer; live writes by default | Those rows are copies of another system. If the phone could insert them, the phone and Sync would disagree about who last wrote the row | An adult insert of money is refused. `--apply` is the only write mode | ADR-0009 |
 | iOS builds with no Mac | Expo cloud for the iOS compile; then GitHub macOS runners for the simulator; then a 4 Dec rule to move off macOS | I don't have a Mac. GitHub macOS minutes bill at 10 times, and by 4 Dec about 1,100 of the 1,800 minutes used had come from the TestFlight and simulator workflows | Those macOS minutes, then locking those GitHub workflows off and sending the builds to Expo | rule |
-| News stored as an excerpt plus a link, not full text | Full text; excerpt plus link; link only | An excerpt row was about 619 bytes, or about 4.17 MB per 90 days as of 7 Dec 2026 11:20 SGT, shadow run in progress, final report due 7 Dec evening, against 425 MB free on a 500 MB cap. Full text risked 803 MB a year. Link only would make desks open every link | No full article in the store | News Pipeline ADR-001 |
+| News stored as an excerpt plus a link, not full text | Full text; excerpt plus link; link only | An excerpt row was about 586 bytes, or about 3.10 MB per 90 days (Final 4–7 Dec shadow run), against 425 MB free on a 500 MB cap. Full text risked 803 MB a year. Link only would make desks open every link | No full article in the store | News Pipeline ADR-001 |
 | Web deploys batched, at most one a day | Many small pin-and-deploy runs | The 4 Dec rule is to batch those runs instead of many small ones | A web change can wait until the next batched deploy | rule |
 
 ## Take aways
