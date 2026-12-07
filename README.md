@@ -150,7 +150,9 @@ FamilyHub has 13 architecture decision records; these are five of the key ones a
 3. **Follow Lauren Tan ([@poteto](https://x.com/poteto)).** Her pstack plugin and her way of working with agents shaped how I build.
 4. **Use Dr Eggbot, and minimise bots.** Design each bot for one tight job, and don't add a bot when an existing one can take the work.
 5. **Keep reflecting and question everything.** That includes the bots, the rules and me.
+6. **"I don't know what I don't know."** I used to work through unknowns in a straight line, one at a time. With Grok Bot every unknown becomes a loop: find it, fix it, move on. Each loop takes me further and shows me new unknowns, and each one closes faster than the last, so the progress compounds.
+7. **Velocity!**
 
 ## About the data here
 
-The numbers come from the GitHub API and the notes my bots keep. I've left out secrets, account identifiers and family details. The screenshots come from the app's own web build with market data only, and each one says so.
+The numbers come from the GitHub API and the notes my bots keep. I've left out secrets, account identifiers and family details. In the images, faces, names and family details are blurred or softened.
