@@ -40,17 +40,17 @@ flowchart TD
 - Database size: the planned usage is about 39 MB in the middle case and 114 MB in the high case, against 425 MB free on 4 December.
 - Sources: 137 registered, 130 of them active, on 4 December.
 
-**The shadow run.** It started on 4 December 2026 and writes files only, with no database and no Notion yet. It started with 39 X handles and 4 RSS feeds; a 40th handle was added mid-run on 5 December. So far (7 Dec, run still in progress): 40 X handles, 4 RSS feeds, and 222 items kept (100 on 4 December, 58 on 5 December, 39 on 6 December, 25 so far on 7 December). Results from 4 December 15:26 SGT through the latest tick at 7 December 11:20 SGT:
+**The shadow run.** It started on 4 December 2026 and writes files only, with no database and no Notion yet. It started with 39 X handles and 4 RSS feeds; a 40th handle was added mid-run on 5 December. Final 4–7 Dec shadow run: 40 X handles, 4 RSS feeds, and 235 items kept (~59 a day; 100 on 4 December, 58 on 5 December, 39 on 6 December, 38 on 7 December). Results from 4 December 15:26 SGT through 7 December 19:18 SGT:
 
-| | 4 Dec | 5 Dec | 6 Dec | 7 Dec (to 11:20) | Total |
+| | 4 Dec | 5 Dec | 6 Dec | 7 Dec | Total |
 |---|---|---|---|---|---|
-| X calls | 17 | 24 | 23 | 11 | 75 |
-| Posts returned | 335 | 105 | 60 | 39 | 539 |
-| Kept | 100 | 58 | 39 | 25 | 222 |
-| Dropped as noise | 41 | 49 | 21 | 16 | 127 |
+| X calls | 17 | 24 | 23 | 14 | 78 |
+| Posts returned | 335 | 105 | 60 | 44 | 544 |
+| Kept | 100 | 58 | 39 | 38 | 235 |
+| Dropped as noise | 41 | 49 | 21 | 23 | 134 |
 | Errors | 0 | 0 | 0 | 0 | 0 |
 
-Drops by reason: 71 low-engagement, 38 short, 16 dupe, 2 handle-cap. Peak X calls in a day were 24 on 5 December; peak posts read were 335 on 4 December, 33.5% of the 1,000/day X-read cap. At about 619 bytes per excerpt-only row, 222 items over 2.83 days projects to about 4.17 MB for 90 days (no full text). The trial was shortened to 1 to 3 days on 4 December, with a final report due 7 December evening.
+Drops by reason: 75 low-engagement, 41 short, 16 dupe, 2 handle-cap. Peak X calls in a day were 24 on 5 December; peak posts read were 335 on 4 December, 33.5% of the 1,000/day X-read cap. At about 586 bytes per excerpt-only row, 235 items over 4 days projects to about 3.10 MB for 90 days (no full text). 12 handles returned zero posts. The Collector went live on 7 December; desks are switching over one at a time, starting with QNT. The shadow run continues only as a backstop.
 
 ## 2. Tuhipa
 
