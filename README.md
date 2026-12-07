@@ -154,3 +154,5 @@ FamilyHub has 13 architecture decision records; these are five of the key ones a
 ## About the data here
 
 The numbers come from the GitHub API and the notes my bots keep. I've left out secrets, account identifiers and family details. In the images, faces, names and family details are blurred or softened.
+
+*Drafted with Remy, my Grok Bot Chief of Staff.*
