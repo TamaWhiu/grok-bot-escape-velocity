@@ -47,9 +47,9 @@ flowchart TD
 - **OTA vs native:** decided by a runtime fingerprint check (see FamilyHub PRs #249 and #250).
 - **Proof table:** [PR #250](https://github.com/TamaWhiu/FamilyHub/pull/250) is an example: its verdict table marked iPhone and iPad NOT VERIFIED until a human checked on a device.
 
-## Decisions I'd defend
+## Key decisions and drivers
 
-FamilyHub has 13 architecture decision records; these are the five I'd defend in a review.
+FamilyHub has 13 architecture decision records; these are five of the key ones and what drove them.
 
 | Decision | Options weighed | Why | Cost I accepted | Record |
 | --- | --- | --- | --- | --- |
