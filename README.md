@@ -1,7 +1,5 @@
 # Grok Bot Escape Velocity 🚀
 
-*Private draft for my review. Not yet public.*
-
 I'm Tama, a builder at heart: a developer and architect who partners with the business to turn technology into real value. I'm based in Singapore, and probably older than most people building with AI agents. I started in technology on the infrastructure side, then moved into development with Classic ASP, ASP.NET, SQL Server and SharePoint. As a Solution Architect and later an Enterprise Architect, working directly with the business in the insurance, media and finance industries, I was always looking for technology that helps a business and adds value, not just a shiny new Flux Capacitor.
 
 That carried on into my personal projects. I explored React, UI libraries, newer frameworks, CI pipelines and hosting options like Kubernetes. But too often they took more time to build and put up barriers instead of adding value: more to learn, and no giant leaps forward in delivery. So I stopped.
