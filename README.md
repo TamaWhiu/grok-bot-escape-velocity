@@ -145,7 +145,7 @@ FamilyHub has 13 architecture decision records; these are five of the key ones a
 
 ## Take aways
 
-1. **Think big, be purposeful.** Know the value you're after before you build.
+1. **Think big, be purposeful.** Know the value objectives you're after before you build. There may be detours and shiny things may lure you down rabbit holes :-)
 2. **Velocity is the real surprise.** Grok Bot and Cursor work at machine speed, so the loop from idea to delivery can be extremely quick. That means your guardrails and governance need to be in place from the start, not bolted on later.
 3. **Follow Lauren Tan ([@poteto](https://x.com/poteto)).** Her pstack plugin and her way of working with agents shaped how I build.
 4. **Use Dr Eggbot, and minimise bots.** Design each bot for one tight job, and don't add a bot when an existing one can take the work.
