@@ -21,7 +21,7 @@ flowchart TD
     SB["Supabase: staged excerpts"]
     NS["Notion: News Sources and Contracts"]
     RUL["Rules engine"]
-    DESKS["Money brief, Tama Daily, KOL (QNT on demand)"]
+    DESKS["Money brief, my daily brief, KOL (QNT on demand)"]
     OUT["Daily Notion output"]
     FB["Feedback: useful or noise"]
     SRC --> COL
@@ -40,7 +40,7 @@ flowchart TD
 - Database size: the planned usage is about 39 MB in the middle case and 114 MB in the high case, against 425 MB free on 4 December.
 - Sources: 137 registered, 130 of them active, on 4 December.
 
-**The shadow run.** It started on 4 December 2026 and writes files only, with no database and no Notion yet. It started with 39 X handles and 4 RSS feeds; a 40th handle was added mid-run on 5 December. As of 7 Dec 2026 11:20 SGT, shadow run in progress, final report due 7 Dec evening (Singapore time): 40 X handles, 4 RSS feeds, and 222 items kept (100 on 4 December, 58 on 5 December, 39 on 6 December, 25 so far on 7 December). Results from 4 December 15:26 SGT through the latest tick at 7 December 11:20 SGT:
+**The shadow run.** It started on 4 December 2026 and writes files only, with no database and no Notion yet. It started with 39 X handles and 4 RSS feeds; a 40th handle was added mid-run on 5 December. So far (7 Dec, run still in progress): 40 X handles, 4 RSS feeds, and 222 items kept (100 on 4 December, 58 on 5 December, 39 on 6 December, 25 so far on 7 December). Results from 4 December 15:26 SGT through the latest tick at 7 December 11:20 SGT:
 
 | | 4 Dec | 5 Dec | 6 Dec | 7 Dec (to 11:20) | Total |
 |---|---|---|---|---|---|
