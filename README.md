@@ -2,15 +2,15 @@
 
 *Private draft for my review. Not yet public.*
 
-I'm Tama, a builder at heart: a developer and architect who partners with the business to turn technology into real value. I'm based in Singapore, and probably older than most people building with AI agents. I started in technology on the infrastructure side, then moved into development with Classic ASP, ASP.NET, SQL Server and SharePoint. As a Solution Architect and later an Enterprise Architect, working directly with the business in the finance industry, I was always looking for technology that helps a business and adds value, not just a shiny new Flux Capacitor.
+I'm Tama, a builder at heart: a developer and architect who partners with the business to turn technology into real value. I'm based in Singapore, and probably older than most people building with AI agents. I started in technology on the infrastructure side, then moved into development with Classic ASP, ASP.NET, SQL Server and SharePoint. As a Solution Architect and later an Enterprise Architect, working directly with the business in the insurance, media and finance industries. I was always looking for technology that helps a business and add value, not just a shiny new Flux Capacitor.
 
-That carried on into my personal projects. I explored React, UI, newer frameworks, CI pipelines and hosting options like Kubernetes. But too often they took more time to build and put up barriers instead of adding value: more to learn, and no giant leaps forward in delivery. So I stopped.
+That carried on into my personal projects. I explored React, UI libraries, newer frameworks, CI pipelines and hosting options like Kubernetes. But too often they took more time to build and put up barriers instead of adding value: more to learn, and no giant leaps forward in delivery. So I stopped.
 
-Every product and tech team I've been part of was reasonably large and held back by one barrier or another. So while I had high hopes for Grok Bot, I was sceptical. All I can say is wow. The productivity is through the roof! I have never iterated, failed, pivoted, delivered, learnt/ and looped like this.  I've had to flip my mindset and not focus on the expected linear approach and just go big. 
+Every product and tech team I've been part of was reasonably large, linear and held back by one barrier or another. So while I had high hopes for Grok Bot, I was skeptical. All I can say is wow. The productivity is through the roof! I have never iterated, failed, pivoted, delivered, learnt/ and looped like this. I've had to flip my mindset and not focus on the expected linear approach and just go big.
 
 I run around 20 Grok Bots: a number of them for family operations, and the key ones for building, which I cover below. With a builder's skill set and an adding-value mindset, Grok Bot is phenomenal. It's a journey.
 
-Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. It's a private schedule and data hub for my household. The web build is hosted on the Internet Computer: end to end from the phone app to crypto hosting. Architect plans in Grok Bot and launches Cursor cloud agents that write the FamilyHub code and open the pull requests — 243 merged in 64 days — with CI, over-the-air updates, and pin and deploy after that. The numbers are on the [FamilyHub page](project-familyhub.md).
+Building has been awesome, and it led to **Family Hub**. After about a decade of stop-start, I've shipped my first mobile app to my own iPhone through TestFlight. With a family in 3 different countries Family Hub is a private schedule and data hub for us. The web build is hosted on the Internet Computer: end to end from the phone app to crypto hosting. Architect plans in Grok Bot and launches Cursor cloud agents that write the Family Hub code and open the pull requests — 243 merged in 64 days — with CI, over-the-air updates, and pin and deploy after that. The numbers are on the [FamilyHub page](project-familyhub.md).
 
 Nothing here is a launch announcement. It's a record of what worked, what didn't, and what I'd do again.
 
@@ -198,4 +198,3 @@ flowchart TD
 ## About the data here
 
 The numbers come from the GitHub API and the notes my bots keep. I've left out secrets, account identifiers and family details. The screenshots come from the app's own web build with market data only, and each one says so.
-
