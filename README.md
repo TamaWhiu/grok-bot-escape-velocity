@@ -123,27 +123,13 @@ The bots are good at finding the constraint, as long as I ask for the number.
 - **Database size.** The family database is on a free plan with a 500 MB limit. For the news pipeline, the design had to prove it would fit in the 425 MB that was free on 4 December.
 - **X reads.** The shared X search allows 1,000 reads a day and 30 a minute, so the news collector was designed around calls, not posts.
 
-### 9. Culminating in FamilyHub
+## Projects
 
-I'm much more experienced in web than mobile, and FamilyHub is how I'm learning iPhone. It started from a blank Expo project on 1 October 2026 and had its latest change on 4 December: 245 commits, 243 merged pull requests, and 70 over-the-air update runs in under two months. Architect plans the work in Grok Bot; Cursor cloud agents write the code and open the PRs. See [project-familyhub.md](project-familyhub.md).
+**✅ Shipped: Family Hub.** My first mobile app after a decade of stop-start. A blank Expo project on 1 October, then 243 merged pull requests in 64 days, with over-the-air updates, TestFlight, and web hosting on the Internet Computer. Architect plans the work in Grok Bot and Cursor cloud agents write the code. → [How it was built and shipped](project-familyhub.md)
 
-How a change ships, in short. The full notes are on the [FamilyHub page](project-familyhub.md#how-a-change-ships).
+**🔄 Next: News Pipeline.** One collector, one set of rules and one daily output for the whole bot fleet. The shadow run started on 4 December and, as of 7 Dec 2026 11:20 SGT, had kept 222 items with 0 errors. → [Design and numbers](project-next.md)
 
-```mermaid
-flowchart TD
-    T[Tama asks] --> B["Architect brief: restate the problem; proof required"]
-    B --> C[Cursor cloud agent]
-    C --> P["PR with a proof table and the 8 protected behaviours"]
-    P --> CI[CI]
-    CI --> M[Merge]
-    M --> OTA["OTA update for JS-only changes"]
-    M --> TF["TestFlight build for native changes"]
-    M --> PIN["whiu-icp FamilyHub pin and deploy for the web"]
-    OTA --> CHK[Tama checks on his phone]
-    TF --> CHK
-    PIN --> CHK
-    CHK --> N["Notion card ticked Checked and moved to Done"]
-```
+**⏭️ After that: Tuhipa.** The family app I've been trying to build for years. The early version only ever ran locally; now the method is proven. → [Tuhipa](project-next.md#2-tuhipa)
 
 ## Decisions I'd defend
 
@@ -156,36 +142,6 @@ FamilyHub has 13 architecture decision records; these are the five I'd defend in
 | iOS builds with no Mac | Expo cloud for the iOS compile; then GitHub macOS runners for the simulator; then a 4 Dec rule to move off macOS | I don't have a Mac. GitHub macOS minutes bill at 10 times, and by 4 Dec about 1,100 of the 1,800 minutes used had come from the TestFlight and simulator workflows | Those macOS minutes, then locking those GitHub workflows off and sending the builds to Expo | rule |
 | News stored as an excerpt plus a link, not full text | Full text; excerpt plus link; link only | An excerpt row was about 619 bytes, or about 4.17 MB per 90 days as of 7 Dec 2026 11:20 SGT, shadow run in progress, final report due 7 Dec evening, against 425 MB free on a 500 MB cap. Full text risked 803 MB a year. Link only would make desks open every link | No full article in the store | News Pipeline ADR-001 |
 | Web deploys batched, at most one a day | Many small pin-and-deploy runs | The 4 Dec rule is to batch those runs instead of many small ones | A web change can wait until the next batched deploy | rule |
-
-## What's next
-
-1. **News Pipeline:** one collector, one set of filtering rules, one daily output, and a feedback loop. The shadow run started on 4 December and, as of 7 Dec 2026 11:20 SGT, shadow run in progress, final report due 7 Dec evening, had kept 222 items from 40 X handles and 4 RSS feeds. See [project-next.md](project-next.md).
-
-![News Pipeline design](images/news-pipeline.svg)
-
-```mermaid
-flowchart TD
-    SRC["Sources: X handles, RSS, X queries, websites, APIs, YouTube"]
-    COL["Collector: housekeeping"]
-    SB["Supabase: staged excerpts"]
-    NS["Notion: News Sources and Contracts"]
-    RUL["Rules engine"]
-    DESKS["Money brief, Tama Daily, KOL (QNT on demand)"]
-    OUT["Daily Notion output"]
-    FB["Feedback: useful or noise"]
-    SRC --> COL
-    NS --> COL
-    COL --> SB
-    SB --> RUL
-    NS --> RUL
-    RUL --> DESKS
-    RUL --> OUT
-    DESKS --> FB
-```
-
-2. **Tuhipa:** the app I've been trying to build for years, planned after FamilyHub. The early Tuhipa app took forever and only ever ran locally with Expo, while FamilyHub shipped to TestFlight in 64 days. There's a video of that early version on [tuhipa.com](https://www.tuhipa.com).
-
-![An early Tuhipa app screen. Faces and names are blurred.](images/tuhipa-before.svg)
 
 ## Take aways
 
