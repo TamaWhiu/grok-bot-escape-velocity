@@ -40,17 +40,17 @@ flowchart TD
 - Database size: the planned usage is about 39 MB in the middle case and 114 MB in the high case, against 425 MB free on 4 December.
 - Sources: 137 registered, 130 of them active, on 4 December.
 
-**The shadow run.** It started on 4 December 2026 and writes files only, with no database and no Notion yet. It started with 39 X handles and 4 RSS feeds; a 40th handle was added mid-run on 5 December. The interim day-1 report at 15:22 SGT on 5 December (Singapore time): 40 X handles, 4 RSS feeds, and 152 items kept (100 on 4 December, 52 so far on 5 December). Results from the first two runs on 4 December (15:26 and 19:18 Singapore time):
+**The shadow run.** It started on 4 December 2026 and writes files only, with no database and no Notion yet. It started with 39 X handles and 4 RSS feeds; a 40th handle was added mid-run on 5 December. As of 7 Dec 2026 11:20 SGT, shadow run in progress, final report due 7 Dec evening (Singapore time): 40 X handles, 4 RSS feeds, and 222 items kept (100 on 4 December, 58 on 5 December, 39 on 6 December, 25 so far on 7 December). Results from 4 December 15:26 SGT through the latest tick at 7 December 11:20 SGT:
 
-| | Run 1 | Run 2 | Total |
-|---|---|---|---|
-| X calls | 11 | 6 | 17 |
-| Posts returned | 248 | 87 | 335 |
-| Kept | 92 | 8 | 100 |
-| Dropped as noise | 37 | 4 | 41 |
-| Errors | 0 | 0 | 0 |
+| | 4 Dec | 5 Dec | 6 Dec | 7 Dec (to 11:20) | Total |
+|---|---|---|---|---|---|
+| X calls | 17 | 24 | 23 | 11 | 75 |
+| Posts returned | 335 | 105 | 60 | 39 | 539 |
+| Kept | 100 | 58 | 39 | 25 | 222 |
+| Dropped as noise | 41 | 49 | 21 | 16 | 127 |
+| Errors | 0 | 0 | 0 | 0 | 0 |
 
-The trial was shortened to 1 to 3 days on 4 December, with a report after day 1.
+Drops by reason: 71 low-engagement, 38 short, 16 dupe, 2 handle-cap. Peak X calls in a day were 24 on 5 December; peak posts read were 335 on 4 December, 33.5% of the 1,000/day X-read cap. At about 619 bytes per excerpt-only row, 222 items over 2.83 days projects to about 4.17 MB for 90 days (no full text). The trial was shortened to 1 to 3 days on 4 December, with a final report due 7 December evening.
 
 ## 2. Tuhipa
 
