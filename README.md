@@ -93,7 +93,7 @@ Some of my processes didn't stick, and the reasons are useful.
 - **Crawling screens costs too much.** On 7 September I stopped a crawl of old OneNote pages because the token cost was out of proportion. I exported and pasted the key pages instead.
 - **Miro and Notion.** Miro boards are readable, but sticky notes come back to the bot as a picture of the board, which is hard to work from. A Notion page is easier for a bot to read. But I found Notion and Obsidian clunky for my own 12-month to 5-year planning board, so I kept Miro for that one visual board and linked out to the detail.
 - **A Slack canvas for the meeting agenda.** I deleted it on 30 September. The calendar invite became the single copy.
-- **Pages.** I tried Grok Bot Pages for status and money views. The status page was built on 22 October. Since 13 November the rule has been one owner per page, no duplicates, and only the UX bot builds them, from written handoffs. The Pages rulebook and template are now locked files.
+- **Pages.** I tried Grok Bot Pages for status and money views. The status page was built on 22 October. Since 13 November the rule has been one owner per page, no duplicates, and only the UX bot builds them, from written handoffs. The Pages rulebook and template are now locked files, and I'm now planning to move the Pages to Notion.
 
 ### 5. Reusing as much as possible
 
