@@ -54,10 +54,14 @@ Drops by reason: 71 low-engagement, 38 short, 16 dupe, 2 handle-cap. Peak X call
 
 ## 2. Tuhipa
 
-Tuhipa is a family-connection app I've been trying to build for years, aimed first at Māori families ("Connecting family on their cultural journey"). It is planned after FamilyHub, and the repos go back to 2017.
+Tuhipa is a family-connection app I've been trying to build for years, aimed first at Māori families ("Connecting family on their cultural journey"). It is planned after Family Hub, and the repos go back to 2017.
 
-The early Tuhipa app took forever and only ever ran locally with Expo, while FamilyHub shipped to TestFlight in 64 days. There's a video of that early version on [tuhipa.com](https://www.tuhipa.com).
+The early Tuhipa app took forever and only ever ran locally with Expo, while Family Hub had its first iPhone build on TestFlight 13 days after its first commit. There's a video of that early version on [tuhipa.com](https://www.tuhipa.com).
 
 ![An early Tuhipa app screen. Faces and names are blurred.](images/tuhipa-before.svg)
 
-The rebuild is docs-first: a dedicated repo of feature packs and architecture decision records, which agents then implement from. A two-pass archaeology of the 2022 app came first — a UI checklist, then an agent scoring each feature Found, Partial or Missing. Cosmos and GetStream were named in earlier archives, but that pass did not establish them as live in the 2022 app.
+The original was built on React, Cosmos and Kubernetes with Azure DevOps pipelines.
+
+**What Family Hub taught me for Tuhipa.** Family Hub is where I learnt how to build with bots, and the new Tuhipa is being shaped by it. I'll write the decisions down before any code, so every pull request has to show proof and not just a diff. I'll ship over the air first and need a native build only when something native changes. I'll lock protected behaviours early so the bots can't break what already works. I'll give each kind of data one writer, with security enforced on the server. And I'll keep it free to run until it has to scale.
+
+The rebuild is docs-first: a dedicated repo of feature packs and architecture decision records, which agents then implement from. A two-pass review of the old 2022 app came first, a UI checklist and then an agent scoring each feature Found, Partial or Missing.
